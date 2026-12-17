@@ -61,5 +61,5 @@ pip install -r requirements.txt
 
 - Configuração de CDC com Debezium + Kafka
 - Leitura de eventos de mudança (INSERT / UPDATE / DELETE)
-- Schema evolution handling
-- Consumer idempotente com retry
+- Ambiente local completo com Docker Compose
+- Consumer Python que grava no DuckDB os eventos de INSERT
